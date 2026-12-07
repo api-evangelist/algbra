@@ -72,16 +72,24 @@ Algbra is a UK values-based, sustainability-focused fintech operated by Algbra F
 
 Everything profiled for Algbra is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/algbra/](https://apis.io/providers/algbra/)** — or go straight to one of the APIs or properties below.
 
-### APIs (8)
+### APIs (16)
 
 - [Algbra Payment Initiation API (PIS)](https://apis.io/apis/algbra/algbra-payment-initiation-api/) — Algbra's UK Open Banking Payment Initiation (PIS) dedicated interface under the OBIE Read/Write Standard v3.1.8, allowing authorised PISP Third Party…
 - [Algbra Confirmation of Funds API (CBPII)](https://apis.io/apis/algbra/algbra-confirmation-of-funds-api/) — Algbra's UK Open Banking Confirmation of Funds (CBPII) dedicated interface under the OBIE Read/Write Standard v3.1.8, allowing authorised CBPII Third Party…
 - [Algbra Partner Banking API](https://apis.io/apis/algbra/algbra-partner-banking-api/) — Algbra Labs' first-party Partner Banking (Banking-as-a-Service) API for B2B partners, covering customer onboarding and compliance checks, primary and…
-- [Algbra Account Access API](https://apis.io/apis/algbra/algbra-account-access-api/) — The Account Access API from Algbra — 2 operation(s) for account access.
 - [Algbra Accounts API](https://apis.io/apis/algbra/algbra-accounts-api/) — The Accounts API from Algbra — 2 operation(s) for accounts.
-- [Algbra Balances API](https://apis.io/apis/algbra/algbra-balances-api/) — The Balances API from Algbra — 1 operation(s) for balances.
-- [Algbra Beneficiaries API](https://apis.io/apis/algbra/algbra-beneficiaries-api/) — The Beneficiaries API from Algbra — 1 operation(s) for beneficiaries.
 - [Algbra Transactions API](https://apis.io/apis/algbra/algbra-transactions-api/) — The Transactions API from Algbra — 1 operation(s) for transactions.
+- [Algbra Automated Payments API](https://apis.io/apis/algbra/algbra-automated-payments-api/) — The Automated Payments API from Algbra — 4 operation(s) for automated payments.
+- [Algbra Cards API](https://apis.io/apis/algbra/algbra-cards-api/) — The Cards API from Algbra — 1 operation(s) for cards.
+- [Algbra Compliance API](https://apis.io/apis/algbra/algbra-compliance-api/) — The Compliance API from Algbra — 4 operation(s) for compliance.
+- [Algbra Customers API](https://apis.io/apis/algbra/algbra-customers-api/) — The Customers API from Algbra — 4 operation(s) for customers.
+- [Algbra Investments API](https://apis.io/apis/algbra/algbra-investments-api/) — The Investments API from Algbra — 5 operation(s) for investments.
+- [Algbra Onboarding Prospects - Business API](https://apis.io/apis/algbra/algbra-onboarding-prospects-business-api/) — The Onboarding Prospects - Business API from Algbra — 3 operation(s) for onboarding prospects - business.
+- [Algbra Onboarding Prospects - Personal API](https://apis.io/apis/algbra/algbra-onboarding-prospects-personal-api/) — The Onboarding Prospects - Personal API from Algbra — 3 operation(s) for onboarding prospects - personal.
+- [Algbra Partner API](https://apis.io/apis/algbra/algbra-partner-api/) — The Partner API from Algbra — 2 operation(s) for partner.
+- [Algbra Partners API](https://apis.io/apis/algbra/algbra-partners-api/) — The Partners API from Algbra — 2 operation(s) for partners.
+- [Algbra Payment Simulations API](https://apis.io/apis/algbra/algbra-payment-simulations-api/) — The Payment Simulations API from Algbra — 5 operation(s) for payment simulations.
+- [Algbra Payments API](https://apis.io/apis/algbra/algbra-payments-api/) — The Payments API from Algbra — 12 operation(s) for payments.
 
 ### Published properties
 
@@ -105,6 +113,43 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [Algbra Agentic Access](https://apis.io/agentic-access/algbra/algbra-agentic-access/)
 
+#### JSON Schema (40)
+
+The data models the API reads and writes.
+
+- [Pagination](https://apis.io/schemas/algbra/algbra-pagination/)
+- [PartnerAccountBalanceResponse](https://apis.io/schemas/algbra/algbra-partner-account-balance-response/)
+- [PartnerAutomatedPaymentResponse](https://apis.io/schemas/algbra/algbra-partner-automated-payment-response/)
+- [PartnerAutomatedPaymentStateResponse](https://apis.io/schemas/algbra/algbra-partner-automated-payment-state-response/)
+- [PartnerBusinessProspectDetailedResponse](https://apis.io/schemas/algbra/algbra-partner-business-prospect-detailed-response/)
+- [PartnerBusinessProspectResponse](https://apis.io/schemas/algbra/algbra-partner-business-prospect-response/)
+- [PartnerCardFundingInitiatePayload](https://apis.io/schemas/algbra/algbra-partner-card-funding-initiate-payload/)
+- [PartnerCardFundingResponse](https://apis.io/schemas/algbra/algbra-partner-card-funding-response/)
+- [PartnerCreateBusinessProspectRequest](https://apis.io/schemas/algbra/algbra-partner-create-business-prospect-request/)
+- [PartnerCreatePersonalProspectRequest](https://apis.io/schemas/algbra/algbra-partner-create-personal-prospect-request/)
+- [PartnerCreatePrimaryAccountRequest](https://apis.io/schemas/algbra/algbra-partner-create-primary-account-request/)
+- [PartnerCreateSubscriptionRequest](https://apis.io/schemas/algbra/algbra-partner-create-subscription-request/)
+- [PartnerCreateVirtualAccountRequest](https://apis.io/schemas/algbra/algbra-partner-create-virtual-account-request/)
+- [PartnerPaymentExternalPayload](https://apis.io/schemas/algbra/algbra-partner-payment-external-payload/)
+- [PartnerPaymentFundingInitiatePayload](https://apis.io/schemas/algbra/algbra-partner-payment-funding-initiate-payload/)
+- [PartnerPaymentInternalPayload](https://apis.io/schemas/algbra/algbra-partner-payment-internal-payload/)
+- [PartnerPaymentResponse](https://apis.io/schemas/algbra/algbra-partner-payment-response/)
+- [PartnerPersonalProspectDetailedResponse](https://apis.io/schemas/algbra/algbra-partner-personal-prospect-detailed-response/)
+- [PartnerPersonalProspectDueDiligenceInfo](https://apis.io/schemas/algbra/algbra-partner-personal-prospect-due-diligence-info/)
+- [PartnerPersonalProspectResponse](https://apis.io/schemas/algbra/algbra-partner-personal-prospect-response/)
+- [PartnerPrimaryAccountResponse](https://apis.io/schemas/algbra/algbra-partner-primary-account-response/)
+- [PartnerProductVariantResponse](https://apis.io/schemas/algbra/algbra-partner-product-variant-response/)
+- [PartnerProductVariantReturnsResponse](https://apis.io/schemas/algbra/algbra-partner-product-variant-returns-response/)
+- [PartnerProgramAccountResponse](https://apis.io/schemas/algbra/algbra-partner-program-account-response/)
+- [PartnerQuestionnaireQuestionAnswerRequest](https://apis.io/schemas/algbra/algbra-partner-questionnaire-question-answer-request/)
+- …and 15 more published on APIs.io
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Algbra Context](https://apis.io/jsonld/algbra/algbra-context/)
+
 #### Collections (1)
 
 Postman and Open Collection request collections.
@@ -116,6 +161,12 @@ Postman and Open Collection request collections.
 OpenAPI overlays, including conversational phrasing for each operation.
 
 - [Algbra Account Transaction Api Overlay](https://apis.io/overlays/algbra/algbra-account-transaction-api-overlay/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Algbra API Rules](https://apis.io/rules/algbra/algbra-rules/)
 
 #### Security (3)
 
